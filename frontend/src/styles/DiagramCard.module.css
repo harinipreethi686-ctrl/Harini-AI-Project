@@ -1,0 +1,142 @@
+.main {
+    width: 100%;
+    margin: 24px 0;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(225,29,72,0.08);
+    border: 1px solid rgba(225,29,72,0.12);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.header {
+    background: linear-gradient(135deg, #e11d48 0%, #be123c 100%);
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header h3 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.badge {
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.viewerWrapper {
+    width: 100%;
+    height: 480px;
+    background: #f8fafc;
+    position: relative;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.viewer {
+    border: none;
+    height: 100%;
+    width: 100%;
+    display: block;
+}
+
+.explanationSection {
+    padding: 24px;
+    background: #ffffff;
+}
+
+.explanationSection h4 {
+    margin: 0 0 12px 0;
+    color: var(--secondary);
+    font-size: 1.1rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.explanationSection h4::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 16px;
+    background: var(--primary);
+    border-radius: 2px;
+}
+
+.explanationContent {
+    background: #fff8f9;
+    border: 1px solid rgba(225,29,72,0.1);
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.explanationText {
+    margin: 0;
+    color: #374151;
+    font-size: 0.975rem;
+    line-height: 1.6;
+    font-family: "Nunito Sans", sans-serif;
+    white-space: pre-wrap;
+}
+
+.loadingContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+    background: #fdfcff;
+    border-radius: 8px;
+    border: 1px solid rgba(139, 92, 246, 0.1);
+}
+
+.loadingText {
+    margin: 0;
+    color: var(--primary);
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.pulseBar {
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #6D28D9 25%, #8B5CF6 50%, #6D28D9 75%);
+    background-size: 200% 100%;
+    animation: loadingBar 1.5s infinite linear;
+    border-radius: 2px;
+}
+
+@keyframes loadingBar {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+.errorContainer {
+    background: #fef2f2;
+    border: 1px solid #fee2e2;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.errorText {
+    margin: 0;
+    color: #b91c1c;
+    font-size: 0.9rem;
+}

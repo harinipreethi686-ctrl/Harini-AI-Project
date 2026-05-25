@@ -1,0 +1,39 @@
+import styles from "../styles/Home.module.css"
+import { RiChatNewLine } from "react-icons/ri";
+import { FaFileUpload, FaCommentMedical, FaFileInvoice } from "react-icons/fa";
+import { Link } from "react-router-dom";
+
+const Home = () => {
+    return (
+        <div className={styles.main}>
+            <div className={styles.mainCard}>
+                <div className={styles.right}>
+                    <h1>Welcome</h1>
+                    <h3>You have <span>0</span> notifications.</h3>
+                    <p>What would you like to do today?</p>
+                </div>
+            </div>
+            <div className={styles.container}>
+                <div className={styles.row}>
+                    <Link to="/new_session" className={styles.cardLink}>
+
+                        <div className={styles.card}>
+                            <RiChatNewLine className={styles.icon} />
+                            <h3>Create New Session</h3>
+                        </div>
+                    </Link>
+                    <Link to="/new_report" className={styles.cardLink}>
+
+                        <div className={styles.card}>
+                            <FaFileUpload className={styles.icon} />
+                            <h3>Upload New Report</h3>
+                        </div>
+                    </Link>
+                </div>
+                
+            </div>
+        </div>
+    );
+}
+
+export default Home;
